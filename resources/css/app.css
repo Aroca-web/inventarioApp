@@ -1,0 +1,67 @@
+
+#paginationContainer .page-link {
+    color: #000000 !important;
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+}
+
+#paginationContainer .page-link:hover {
+    background-color: #f8f9fa;
+    color: #000000;
+}
+
+#paginationContainer .page-item.active .page-link {
+    background-color: #a1a0a0 !important;
+    border-color: #757474 !important;
+    color: #ffffff !important;
+}
+
+#paginationContainer .page-item.disabled .page-link {
+    color: #ccc !important;
+    pointer-events: none;
+}
+
+    #modalLocality .locality-option {
+        display: flex !important;
+        align-items: center !important;
+        padding: 10px 15px !important;
+        margin-bottom: 8px !important;
+        border: 1px solid #dee2e6 !important;
+        border-radius: 8px !important;
+        cursor: pointer !important;
+        transition: all 0.2s ease;
+        background-color: #fff !important;
+    }
+
+    #modalLocality .locality-option:hover {
+        background-color: #f8f9fa !important;
+        border-color: #0d6efd !important;
+    }
+
+    #modalLocality .locality-option.is-selected {
+        background-color: #e7f1ff !important;
+        border-color: #0d6efd !important;
+        color: #084298 !important;
+    }
+
+    #modalLocality .locality-option input[type="checkbox"] {
+        width: 18px !important;
+        height: 18px !important;
+        margin-right: 12px !important;
+        pointer-events: none;
+    }
+
+    #modalLocality .locality-option label {
+        margin-bottom: 0 !important;
+        cursor: pointer !important;
+        font-weight: 500 !important;
+        flex-grow: 1;
+    }
+
+    #modalLocality strong {
+        display: block;
+        margin: 15px 0 10px 5px;
+        color: #6c757d;
+        font-size: 0.85rem;
+        text-transform: uppercase;
+    }
